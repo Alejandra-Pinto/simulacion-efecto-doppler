@@ -1,0 +1,118 @@
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4e6f1;
+    color: #333;
+    display: flex; /* Para centrar el contenido principal */
+    justify-content: center; /* Centrar horizontalmente */
+    align-items: center; /* Centrar verticalmente */
+    height: 100vh; /* Altura total de la pantalla */
+}
+
+#main {
+    display: grid;
+    width: 90%; /* Ajusta el ancho general */
+    max-width: 1200px; /* Limita el ancho para pantallas grandes */
+    margin: auto;
+    height: auto; /* Ajuste dinámico según el contenido */
+}
+
+/* Grid container */
+.grid-container {
+    display: grid;
+    grid-template-columns: 40% 60%;
+    grid-template-rows: auto auto 1fr;
+    gap: 20px;
+    height: 100%;
+    width: 100%; /* Asegura que ocupe todo el ancho permitido */
+}
+
+/* Paneles y botones */
+.panel {
+    background-color: #f1f0f0;
+    border: 1px solid #a8a8a8;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+    padding: 20px;
+}
+
+.button-container {
+    grid-column: 1;
+    grid-row: 3;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    align-items: stretch;
+}
+
+/* Canvas */
+.canvas-container {
+    grid-column: 2;
+    grid-row: 2/4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid #999999;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+}
+/*para la info*/
+.informacion{
+    grid-column: 2;
+    grid-row: 1;
+    display: flex;
+    width: auto;
+    height: auto;
+    justify-content: center;
+    align-items: center;
+    
+    background-color: #f1f0f0;
+    border-radius: 10px; /* Bordes redondeados */
+    border: 1px solid #999999;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+    margin-top: 0;
+    padding-top: 0%;
+}
+.canvas {
+    width: 100%;
+    background-color: #e4e7ec;
+    border-radius: 5px;
+}
+.button {
+    display: inline-block;
+    margin: 3px; /* Reduce el espacio entre botones */
+    padding: 10px 18px; /* Botones más compactos */
+    font-size: 0.9em; /* Texto ligeramente más pequeño */
+    font-weight: bold;
+    color: #ffffff; /* Texto blanco */
+    background-color: rgb(118, 79, 150); /*  moderno */
+    border: none;
+    border-radius: 5px; /* Bordes redondeados */
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Animación suave */
+}
+
+.button:hover {
+    background-color: #437498; /* más oscuro al pasar el mouse */
+    transform: scale(1.03); /* Reducción del efecto de escala */
+}
+
+.button:disabled {
+    background-color: #d3d3d3; /* Botones deshabilitados en gris */
+    color: #888; /* Texto deshabilitado */
+    cursor: not-allowed;
+}
+
+.info-panel {
+    margin-top: 0;
+    margin-bottom: 10px; /* Espacio entre el texto y el canvas */
+    padding: 20px; /* Espaciado interno */
+    text-align: left; /* Alineación del texto */
+}
+
+.info-panel p {
+    margin: 0;
+    padding: 0;
+    /* font-size: 0.9em; Tamaño del texto */
+    color: #333; /* Color de texto */
+}

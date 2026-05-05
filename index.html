@@ -1,0 +1,80 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Simulation of the doppler effect, particularized in the context of sound waves and explored through scenarios where a wave emitting source and wave detecting observer move with a user controllable position, velocity or acceleration.">
+    <meta name="keywords" content="doppler, effect, physics, simulation, lab, sound, waves">
+    <meta name="author" content="Elias Dobrin">
+    <title>Doppler Effect Lab</title>
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">
+    <link rel="stylesheet" type="text/css" href="./style.css">
+</head>
+<body>
+    <div id="main">
+        <div class="grid-container">
+            <!-- Contenedores de datos -->
+            <div class="panel">
+                <h2>Datos Observador</h2>
+                <div class="input-container">
+                    <label>Frecuencia Percibida (Fo):</label>
+                    <span id="FreObs">1.0</span>
+                    <label class="unit-label">Hz</label>
+                    <br>
+                    <br>
+                    <label>Frecuencia Reflejada (Fo):</label>
+                    <span id="FreObs2">0.0</span>
+                    <label class="unit-label">Hz</label>
+                    <br>
+                    <br>
+                    <label for="VelObs">Velocidad (Vo):</label>
+                    <input type="number" id="VelObs" min="-50" max="50" step="0.1" value="0.0">
+                    <label for="VelObs" class="unit-label">m/s</label>  
+                    
+                </div>
+            </div>
+            <div class="panel">
+                <h2>Datos de la fuente emisora</h2>
+                <div class="input-container">
+                    <label for="FreEmi">Frecuencia:</label>
+                    <input type="number" id="FreEmi" min="1" max="100" step="0.1" value="1">
+                    <label for="FreEmi" class="unit-label">Hz</label>
+                    <br>
+                    <br>
+                    <label for="VelEmi">Velocidad (Vs):</label>
+                    <input type="number" id="VelEmi" min="-50" max="50" step="0.1" value="0.0">
+                    <label for="VelEmi" class="unit-label">m/s</label>    
+                </div>
+            </div>
+
+            <div class="button-container">
+                <button type="button" id="button-time-start" class="button">Iniciar (P)</button>
+                <button type="button" id="button-sound-on" class="button">Activar Sonido (M)</button>
+                <button type="button" id="button-time-stop" class="button">Parar (P)</button>  
+                <button type="button" id="button-sound-off" class="button">Desactivar Sonido (M)</button>
+                <button type="button" id="button-second-doppler" class="button">Calcular Segundo Efecto Doppler</button>
+            </div>
+
+            <div class="informacion">
+                <div class="info-panel">
+                <center> <h2 >Instrucciones</h2></center> 
+                
+                    <p id="info-text">
+                        Para direccionar el movimiento de la fuente emisora y del observador tenga en cuenta lo siguiente para la velocidad: <br>
+                        - El sistema de referencia es positivo (+) hacia la derecha y negativo (-) hacia la izquierda. <br>
+                        - Si desea alejar a la fuente, el signo de su velocidad debe ser negativo (va a la izquierda). <br>
+                        - Si desea acercar a la fuente, el signo de su velocidad debe ser positivo (va a la derecha). <br>
+                        - Si desea alejar al observador, el signo de su velocidad debe ser positivo (va a la derecha). <br>
+                        - Si desea acercar al observador, el signo de su velocidad debe ser negativo (va a la izquierda).
+                    </p>
+                </div>
+            </div>
+            <!-- Canvas -->
+            <div class="canvas-container">
+                <canvas width="800" height="600" id="canvas-position" class="canvas"></canvas>
+            </div>
+        </div>
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>
